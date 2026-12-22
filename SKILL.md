@@ -7,6 +7,7 @@
 | 你要干的活 | 先读 | 关键纪律 |
 |---|---|---|
 | 接任务/派活/协调多角色 | `flows/dispatch-sop.md` | 原子任务、派单四要素、验证者≠修复者、汇报双轨 |
+| 新项目开工/框架首次导入 | `kits/project-bootstrap/bootstrap-sop.md`（五节开工清单）+ `kits/project-bootstrap/index-template.md`（索引模板） | T+0 六决策、规格体例只一套、验证者≠修复者、升级条款 |
 | 需求原话→澄清→规格（产品/需求工程） | `kits/fde-intake/README.md`（总览）+ `kits/fde-intake/fde-intake-sop.md`（六步） | 一轮澄清每题附推荐答案、拍板门硬门禁（拍板前不出终稿）、AC 可测化 |
 | 后端新需求/功能开发 | `flows/backend-dev.md` | 影响面分析→方案报批→最小改动→定向验证 |
 | 修 BUG（后端） | `flows/bugfix.md` | 根因先行报批、三假说程序化判别、交付闭环 |
