@@ -2,6 +2,13 @@
 
 格式参考 Keep a Changelog；日期为本地日期。
 
+## [1.4.0] - 2026-12-22
+
+新增「用例进场时点」方法论（测试班起草，总管审核入库）——用例环节从靠自觉转为硬规则。
+
+- `flows/testing.md` 新增第六章：进场锚点（AC 交接=开工令，与开发并行）/ 提测前下限（提测后出用例=破例须登记）/ 档位三档（全量·增量·最小集，对应 ai-qa-prd-workflow full·generation-only+execution-only·smoke-only）/ 无 AC 硬闸（判阻塞上报回溯，出口仅三种，禁止静默跳过）；
+- `kits/fde-intake/fde-intake-sop.md` 第⑥步增补时序锚点一行，与 testing.md 六章互引。
+
 ## [1.3.0] - 2026-12-22
 
 新增 project-bootstrap 开工套件：新项目可复制性收官——导入仓 + 照清单走到 = 作战状态（方法论层齐备，岗位经角色映射表换算）。
