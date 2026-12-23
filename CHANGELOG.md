@@ -2,6 +2,18 @@
 
 格式参考 Keep a Changelog；日期为本地日期。
 
+## [1.5.0] - 2026-12-23
+
+新增「UI 图证」方法论：GUI 自动化以**可选能力槽**入框架——各宿主（DS Bot=deskdive-mcp / Grok=原生桌面操作 / CLI 类=视通道）各自实现，无通道一律降级人工目检；工具名不进方法论正文。
+
+- SKILL.md 贯穿纪律「证据导向」追加证据类型：UI 级断言=截图留痕（通道可用时；不可用降级人工并标注）；
+- flows/testing.md §五：UI 级项按通道有无两档执行，UI 项纳入第六章三档管理；
+- flows/verification.md 第6步：UI 检查点「截图+断言描述」入报告，人工目检保留为无通道兜底；
+- flows/frontend.md：交付自检增补（build 后截图自检，可选增强）+ 页面层通道化增注；
+- flows/bugfix.md：UI 类 BUG 交付附「修复前/修复后」对比图证；
+- kits/project-bootstrap/bootstrap-sop.md ④ 降级对照表新增「桌面 GUI 操作/截图证据（可选）」行；
+- rules/lessons.md 追加判例：DeskDive terminated 排障（读屏流依赖）。
+
 ## [1.4.0] - 2026-12-22
 
 新增「用例进场时点」方法论（测试班起草，总管审核入库）——用例环节从靠自觉转为硬规则。
