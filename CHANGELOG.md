@@ -2,6 +2,20 @@
 
 格式参考 Keep a Changelog；日期为本地日期。
 
+## [1.8.0] - 2026-12-23
+
+项目画像机制（用户拍板）：流程骨架与语言/项目绑定解耦，bot-workflow 正式支持 .NET 项目（HiStore JSLS）。
+
+- `profiles/`（新目录）：画像机制——flows 骨架保持语言无关，分层落点/构建命令/规范底线/TAPD/提交规范等项目事实下沉到 `profiles/<project>.md`；README 含新项目接入最小模板；
+- `profiles/hishop-java.md`（新）：千金4.0 Java 画像（承接原 flows 内嵌的仓职责、api/core/dao/server 落点、Spring 构造器纪律、JDK8 底线、Maven 定向构建、jar 判包特征、前端三仓路由与 Apifox 契约）；
+- `profiles/hishop-jsls.md`（新）：HiStore JSLS .NET 画像（四层落点、Resolve/注入纪律与循环依赖、check.sh 唯一验证入口、dotnet test 定向测试、TDD 强制范围、gitmoji 提交、TAPD 38179520 只修名下）；
+- `flows/backend-dev.md`：阅读入口/模块分析/落点/硬规/定向构建五处改画像引用，语言绑定内容迁出；
+- `flows/bugfix.md`：定向测试命令、测试对接人两处改画像引用；
+- `flows/verification.md`：规范检查、判包产物特征两处改画像引用；
+- `flows/frontend.md`：框架路由、契约文档、发版顺序三处改画像引用；
+- SKILL.md / README.md：开工前置加「先读当前项目画像」，路由表与目录结构同步；
+- `rules/lessons.md` 历史判例不动（只追加纪律），新判例注明适用项目。
+
 ## [1.7.0] - 2026-12-23
 
 测试流程与效率专项（req-024 全流程实战检验输出）：通道地基前置、时间盒降级、脚本结构化——GUI 轮最大效率损耗（通道工程侵占断言时间）成文为硬纪律。

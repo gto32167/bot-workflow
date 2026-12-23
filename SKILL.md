@@ -1,11 +1,12 @@
 # SKILL.md —— 千金团队作业流程包（入口路由）
 
-接任务后先在本表找到工序，读对应文件再动手。所有报告按 `templates/reports.md` 固定格式产出；动手前扫一遍 `rules/lessons.md` 里与本任务域相关的判例（DB 直查、探针、判包、提交纪律等），撞过一次的坑不撞第二次。
+接任务后先做两件事再动手：① 确认当前项目，读项目画像 `profiles/<project>.md`（分层落点、构建/测试命令、规范底线、TAPD 与提交规范；画像缺失按 `profiles/README.md` 模板先建画像）；② 在本表找到工序，读对应文件。所有报告按 `templates/reports.md` 固定格式产出；动手前扫一遍 `rules/lessons.md` 里与本任务域相关的判例（DB 直查、探针、判包、提交纪律等），撞过一次的坑不撞第二次。
 
 ## 路由表
 
 | 你要干的活 | 先读 | 关键纪律 |
 |---|---|---|
+| 确认项目画像（开工前置：分层/命令/规范底线） | `profiles/README.md` + `profiles/<project>.md` | 画像缺失先按 README 模板建画像再开工 |
 | 接任务/派活/协调多角色 | `flows/dispatch-sop.md` | 原子任务、派单四要素、验证者≠修复者、汇报双轨 |
 | 新项目开工/框架首次导入 | `kits/project-bootstrap/bootstrap-sop.md`（五节开工清单）+ `kits/project-bootstrap/index-template.md`（索引模板） | T+0 六决策、规格体例只一套、验证者≠修复者、升级条款 |
 | 需求原话→澄清→规格（产品/需求工程） | `kits/fde-intake/README.md`（总览）+ `kits/fde-intake/fde-intake-sop.md`（六步） | 一轮澄清每题附推荐答案、拍板门硬门禁（拍板前不出终稿）、AC 可测化 |
