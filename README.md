@@ -45,4 +45,4 @@
 
 ## 版本
 
-当前 `v1.5.0`（2026-12-23），演进见 `CHANGELOG.md`；稳定基线 checkout 对应 `vX.Y.Z` tag。
+当前 `v1.6.0`（2026-12-23），演进见 `CHANGELOG.md`；稳定基线 checkout 对应 `vX.Y.Z` tag。

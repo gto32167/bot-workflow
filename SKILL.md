@@ -16,6 +16,7 @@
 | 测试用例/测试执行/造数 | `flows/testing.md` | 三态判定、规则台账、造数用完清零 |
 | 写报告 | `templates/reports.md` | 四项/三项固定格式，未实证项如实列 |
 | 写脚本（探针/造数/清理） | `scripts/README.md` + `scripts/probe_template.py` | 只读优先、凭据走环境变量、用后清零 |
+| GUI 截图/点击/键盘操作（UI 断言证据） | `rules/gui-ops-safety.md` | 三档授权、写操作成对留痕、盲操作禁令 |
 
 ## 五条贯穿纪律（任何工序都适用）
 
